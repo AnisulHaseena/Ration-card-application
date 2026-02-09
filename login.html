@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Services Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+   <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 50px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3f51b5;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.login-btn {
+    background: #3f51b5;
+    color: #fff !important;
+    padding: 6px 16px;
+    border-radius: 6px;
+}
+@media (max-width: 768px) {
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }}
+    .login-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+}
+
+.login-section h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 760px;
+    padding: 0 20px;
+}
+
+.form-group {
+    margin-bottom: 28px;
+    position: relative;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #d0d7de;
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+input:focus {
+    outline: none;
+    border-color: #3b3f7f;
+}
+
+.forgot {
+    position: absolute;
+    right: 0;
+    bottom: -24px;
+    font-size: 14px;
+    color: #4a76b8;
+    text-decoration: none;
+}
+
+.login-btn {
+    width: 100%;
+    margin-top: 30px;
+    padding: 14px;
+    background: #3b3f7f;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.register-link {
+    margin-top: 26px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.register-link a {
+    color: #4a76b8;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .login-section {
+        padding-top: 60px;
+    }
+
+    .login-form {
+        max-width: 100%;
+    }
+}
+
+     .footer {
+    background: #3b3f7f;
+    color: #fff;
+    padding: 26px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info-section {
+        padding: 40px 20px;
+    }
+
+    .info-section h2 {
+        font-size: 24px;
+    }
+
+    .info-section h3 {
+        font-size: 20px;
+    }
+
+    .footer-links {
+        gap: 24px;
+    }
+}
+
+
+   </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo" onclick="redirectTo('index.html')">
+        <span class="logo-icon">⬛</span>
+        <span class="logo-text">G-E-Portal</span>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Login</a>
+    </nav>
+</header>
+<script>
+    function redirectTo(page) {
+    window.location.href = page;
+}
+
+</script>
+<section class="login-section">
+    <h1>Citizen Login</h1>
+
+    <div class="login-form">
+
+        <div class="form-group">
+            <label>Mobile Number/User ID</label>
+            <input type="text" id="userId">
+        </div>
+
+        <div class="form-group">
+            <label>Password/OTP</label>
+            <input type="password" id="password">
+            <a href="#" class="forgot">Forgot password?</a>
+        </div>
+
+        <button class="login-btn" onclick="loginUser()">Login</button>
+
+        <p class="register-link">
+            New user? <a href="register.html">Register</a>
+        </p>
+
+    </div>
+
+</section>
+<script>
+window.onload = () => {
+    setTimeout(() => {
+        document.getElementById("userId").value = "9063452587";
+        document.getElementById("password").value = "232345";
+    }, 500);
+};
+
+function loginUser() {
+    const user = document.getElementById("userId").value;
+    const pass = document.getElementById("password").value;
+
+    if (user === "" || pass === "") {
+        alert("Please enter login credentials");
+        return;
+    }
+
+    // Redirect after login
+    window.location.href = "dashboard.html";
+}
+</script>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="">Terms of Service</a>
+        <a href="">Privacy Policy</a>
+        <a href="">Accessibility</a>
+    </div>
+    <p class="copyright">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+
+
+</body>
+</html>

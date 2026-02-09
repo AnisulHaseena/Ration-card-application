@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Services Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+   <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 50px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3f51b5;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.login-btn {
+    background: #3f51b5;
+    color: #fff !important;
+    padding: 6px 16px;
+    border-radius: 6px;
+}
+
+/* Hero Section */
+.hero {
+    height: calc(100vh - 70px);
+    background: url('bg.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.45);
+    padding: 50px;
+    text-align: center;
+    border-radius: 10px;
+    color: #fff;
+    width: 90%;
+    max-width: 900px;
+}
+
+.hero-overlay h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.hero-overlay p {
+    font-size: 18px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.primary-btn {
+    background: #3f51b5;
+    color: #fff;
+    padding: 14px 26px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.secondary-btn {
+    background: #fff;
+    color: #000;
+    padding: 14px 26px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .hero-overlay h1 {
+        font-size: 30px;
+    }
+
+    .hero-overlay p {
+        font-size: 16px;
+    }
+}
+.info-section {
+    background: #eef2f5;
+    padding: 60px 80px;
+    text-align: left;
+    font-family: 'Inter', sans-serif;
+}
+
+.info-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #000;
+}
+
+.info-section h3 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 14px;
+    color: #000;
+}
+
+.info-section p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #333;
+    max-width: 1100px;
+}
+
+.apply-btn {
+    display: block;
+    margin: 40px auto 0;
+    background: #3b3f7f;
+    color: #fff;
+    border: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Footer */
+.footer {
+    background: #3b3f7f;
+    color: #fff;
+    padding: 26px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info-section {
+        padding: 40px 20px;
+    }
+
+    .info-section h2 {
+        font-size: 24px;
+    }
+
+    .info-section h3 {
+        font-size: 20px;
+    }
+
+    .footer-links {
+        gap: 24px;
+    }
+}
+
+
+   </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo" onclick="redirectTo('index.html')">
+        <span class="logo-icon">⬛</span>
+        <span class="logo-text">G-E-Portal</span>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Login</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-overlay">
+        <h1>Ration Card Services Portal</h1>
+        <p>Apply, track, and manage your ration card online.</p>
+
+        <div class="hero-buttons">
+            <button class="primary-btn" onclick="redirectTo('apply.html')">
+                Apply for New Ration Card
+            </button>
+            <button class="secondary-btn" onclick="redirectTo('status.html')">
+                Check Application Status
+            </button>
+        </div>
+    </div>
+</section>
+
+<script>
+    function redirectTo(page) {
+    window.location.href = page;
+}
+
+</script>
+<section class="info-section">
+    <h2>Eligibility and Required Documents</h2>
+    <p>
+        To be eligible for a ration card, applicants must be residents of the state and not possess any
+        existing ration card. Required documents typically include proof of residence (e.g., Aadhaar card,
+        voter ID), proof of identity (e.g., PAN card, passport), and a recent passport-sized photograph.
+        Specific requirements may vary, so please refer to the detailed guidelines for your region.
+    </p>
+
+    <h3>Contact Us</h3>
+    <p>
+        For any queries or assistance, please contact our helpline at
+        <strong>1800-123-4567</strong> or email us at
+        <strong>support@rationcard.gov.in</strong>.
+    </p>
+
+    <button class="apply-btn" onclick="redirectToApply()">
+        Apply for New Ration Card
+    </button>
+</section>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="">Terms of Service</a>
+        <a href="">Privacy Policy</a>
+        <a href="">Accessibility</a>
+    </div>
+    <p class="copyright">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+<script>
+    function redirectToApply() {
+    window.location.href = "apply.html";
+}
+
+</script>
+
+</body>
+</html>

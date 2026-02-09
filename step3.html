@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Services Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+   <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 50px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3f51b5;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.login-btn {
+    background: #3f51b5;
+    color: #fff !important;
+    padding: 6px 16px;
+    border-radius: 6px;
+}
+@media (max-width: 768px) {
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }}
+    .form-wrapper {
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  margin-top: 30px;
+  font-size: 26px;
+  color: #0f172a;
+}
+
+.subtitle {
+  color: #4b6fa9;
+  margin-bottom: 25px;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.step {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #3b3f7f;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.step.active {
+  background: #3b3f7f;
+}
+
+.step.done {
+  background: #4f79c5;
+}
+
+.line {
+  flex: 1;
+  height: 4px;
+  background: #cbd5e1;
+}
+
+/* Cards */
+.card {
+  background: #f8fafc;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.card h4 {
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 26px;
+  border-radius: 6px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.add-btn {
+  background: #3b3f7f;
+  color: #fff;
+}
+
+.primary {
+  background: #3b3f7f;
+  color: #fff;
+}
+
+.light {
+  background: #f1f5f9;
+  color: #000;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #f1f5f9;
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+td {
+  color: #2563eb;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .actions {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+     .footer {
+    background: #3b3f7f;
+    color: #fff;
+    padding: 26px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info-section {
+        padding: 40px 20px;
+    }
+
+    .info-section h2 {
+        font-size: 24px;
+    }
+
+    .info-section h3 {
+        font-size: 20px;
+    }
+
+    .footer-links {
+        gap: 24px;
+    }
+}
+
+
+   </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo" onclick="redirectTo('index.html')">
+        <span class="logo-icon">⬛</span>
+        <span class="logo-text">G-E-Portal</span>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Login</a>
+    </nav>
+</header>
+<script>
+    function redirectTo(page) {
+    window.location.href = page;
+}
+
+</script>
+<section class="form-wrapper">
+
+  <!-- Step Indicator -->
+  <div class="steps">
+    <span class="step done">1</span>
+    <span class="line"></span>
+    <span class="step active">2</span>
+    <span class="line"></span>
+    <span class="step">3</span>
+    <span class="line"></span>
+    <span class="step">4</span>
+  </div>
+
+  <h2>Family Details</h2>
+  <p class="subtitle">Please provide details of all family members to be included in the ration card.</p>
+
+  <!-- Add Member Form -->
+  <div class="card">
+    <h4>Add Family Member</h4>
+
+    <input type="text" id="relationship" placeholder="Relationship">
+    <input type="number" id="age" placeholder="Age">
+    <input type="text" id="aadhaar" placeholder="Aadhaar Number">
+
+    <button class="btn add-btn" onclick="addMember()">Add Member</button>
+  </div>
+
+  <!-- Family Members Table -->
+  <div class="card">
+    <h4>Family Members</h4>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Relationship</th>
+          <th>Age</th>
+          <th>Aadhaar Number</th>
+        </tr>
+      </thead>
+      <tbody id="memberTable">
+        <!-- Added rows appear here -->
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Navigation Buttons -->
+  <div class="actions">
+    <button class="btn light" onclick="goPrevious()">Previous</button>
+    <button class="btn primary" onclick="goNext()">Next</button>
+  </div>
+
+</section>
+<script>
+    function addMember() {
+  const relationship = document.getElementById("relationship").value;
+  const age = document.getElementById("age").value;
+  const aadhaar = document.getElementById("aadhaar").value;
+
+  if (!relationship || !age || !aadhaar) {
+    alert("Please fill all fields");
+    return;
+  }
+
+  const table = document.getElementById("memberTable");
+
+  const row = document.createElement("tr");
+  row.innerHTML = `
+    <td>${relationship}</td>
+    <td>${age}</td>
+    <td>XXXX-XXXX-${aadhaar.slice(-4)}</td>
+  `;
+
+  table.appendChild(row);
+
+  // Clear inputs
+  document.getElementById("relationship").value = "";
+  document.getElementById("age").value = "";
+  document.getElementById("aadhaar").value = "";
+}
+
+function goNext() {
+  window.location.href = "step4.html"; 
+}
+
+function goPrevious() {
+  window.location.href = "step2.html"; 
+}
+
+</script>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="">Terms of Service</a>
+        <a href="">Privacy Policy</a>
+        <a href="">Accessibility</a>
+    </div>
+    <p class="copyright">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+
+
+</body>
+</html>

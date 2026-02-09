@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Services Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+   <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 50px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3f51b5;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.login-btn {
+    background: #3f51b5;
+    color: #fff !important;
+    padding: 6px 16px;
+    border-radius: 6px;
+}
+@media (max-width: 768px) {
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }}
+    
+.application-section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  background: #eef3f8;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-bottom: 50px;
+}
+
+.steps::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #fff;
+  z-index: 0;
+}
+
+.step {
+  width: 50px;
+  height: 50px;
+  background: #3b3f8c;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  z-index: 1;
+}
+
+.step.active {
+  background: #2f3380;
+}
+
+/* Form */
+h2 {
+  margin-bottom: 30px;
+  color: #0f172a;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+input, select {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #dbe3ef;
+  background: #f9fcff;
+  font-size: 14px;
+}
+
+.btn-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+.next-btn {
+  background: #3b3f8c;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.next-btn:hover {
+  background: #2f3380;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .steps {
+    gap: 10px;
+  }
+}
+     .footer {
+    background: #3b3f7f;
+    color: #fff;
+    padding: 26px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info-section {
+        padding: 40px 20px;
+    }
+
+    .info-section h2 {
+        font-size: 24px;
+    }
+
+    .info-section h3 {
+        font-size: 20px;
+    }
+
+    .footer-links {
+        gap: 24px;
+    }
+}
+
+
+   </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo" onclick="redirectTo('index.html')">
+        <span class="logo-icon">⬛</span>
+        <span class="logo-text">G-E-Portal</span>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Login</a>
+    </nav>
+</header>
+<script>
+    function redirectTo(page) {
+    window.location.href = page;
+}
+
+</script>
+<section class="application-section">
+
+  <!-- Step Indicator -->
+  <div class="steps">
+    <a href="step1.html" class="step active">1</a>
+    <a href="step2.html" class="step">2</a>
+    <a href="step3.html" class="step">3</a>
+    <a href="step4.html" class="step">4</a>
+  </div>
+
+  <h2>Applicant Details</h2>
+
+  <form id="applicantForm">
+    <div class="form-group">
+      <label>Name</label>
+      <input type="text" id="name">
+    </div>
+
+    <div class="form-group">
+      <label>Gender</label>
+      <select id="gender">
+        <option value="">Select</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Date of Birth</label>
+      <input type="date" id="dob">
+    </div>
+
+    <div class="form-group">
+      <label>Aadhaar Number</label>
+      <input type="text" id="aadhaar">
+    </div>
+
+    <div class="form-group">
+      <label>Mobile Number</label>
+      <input type="text" id="mobile">
+    </div>
+
+    <div class="btn-wrap">
+      <button type="button" class="next-btn" onclick="goNext()">Next</button>
+    </div>
+  </form>
+
+</section>
+<script>
+    // Auto-fill demo after load
+window.onload = () => {
+  setTimeout(() => {
+    document.getElementById("name").value = "Priya Sharma";
+    document.getElementById("gender").value = "Female";
+    document.getElementById("dob").value = "1997-06-26";
+    document.getElementById("aadhaar").value = "6363 8545 6954";
+    document.getElementById("mobile").value = "9361485675";
+  }, 1000);
+};
+
+// Next button redirect
+function goNext() {
+  window.location.href = "step2.html";
+}
+
+</script>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="">Terms of Service</a>
+        <a href="">Privacy Policy</a>
+        <a href="">Accessibility</a>
+    </div>
+    <p class="copyright">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+
+
+</body>
+</html>

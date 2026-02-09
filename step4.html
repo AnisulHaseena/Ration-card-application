@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Services Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+   <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 50px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3f51b5;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.login-btn {
+    background: #3f51b5;
+    color: #fff !important;
+    padding: 6px 16px;
+    border-radius: 6px;
+}
+@media (max-width: 768px) {
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }}
+    .container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* Stepper */
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.step {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #d0d4e8;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.step.active {
+  background: #3b3f8c;
+}
+
+.line {
+  flex: 1;
+  height: 4px;
+  background: #d0d4e8;
+}
+
+/* Text */
+h2 {
+  margin-bottom: 10px;
+}
+
+.sub-text {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Documents */
+.documents {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.doc-card {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.doc-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon {
+  font-size: 28px;
+}
+
+.doc-card h4 {
+  font-size: 16px;
+}
+
+.doc-card p {
+  font-size: 13px;
+  color: #666;
+}
+
+/* Buttons */
+.upload-btn {
+  background: #f0f0f0;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.upload-btn.uploaded {
+  background: #3b3f8c;
+  color: #fff;
+}
+
+.actions {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.prev-btn {
+  background: #e0e0e0;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.submit-btn {
+  background: #3b3f8c;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .doc-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .actions {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+     .footer {
+    background: #3b3f7f;
+    color: #fff;
+    padding: 26px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info-section {
+        padding: 40px 20px;
+    }
+
+    .info-section h2 {
+        font-size: 24px;
+    }
+
+    .info-section h3 {
+        font-size: 20px;
+    }
+
+    .footer-links {
+        gap: 24px;
+    }
+}
+
+
+   </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo" onclick="redirectTo('index.html')">
+        <span class="logo-icon">⬛</span>
+        <span class="logo-text">G-E-Portal</span>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Login</a>
+    </nav>
+</header>
+<script>
+    function redirectTo(page) {
+    window.location.href = page;
+}
+
+</script>
+<div class="container">
+
+  <!-- Stepper -->
+  <div class="stepper">
+    <div class="step ">1</div>
+    <div class="line"></div>
+    <div class="step ">2</div>
+    <div class="line"></div>
+    <div class="step">3</div>
+    <div class="line"></div>
+    <div class="step active">4</div>
+  </div>
+
+  <h2>Upload Documents</h2>
+  <p class="sub-text">
+    Please upload the following documents to complete your application.
+    Ensure all documents are clear and legible.
+  </p>
+
+  <!-- Documents List -->
+  <div class="documents">
+
+    <div class="doc-card">
+      <div class="doc-info">
+        <span class="icon">📄</span>
+        <div>
+          <h4>Aadhaar Card</h4>
+          <p>Upload a clear copy of your Aadhaar card.</p>
+        </div>
+      </div>
+      <button class="upload-btn uploaded">Uploaded</button>
+    </div>
+
+    <div class="doc-card">
+      <div class="doc-info">
+        <span class="icon">📄</span>
+        <div>
+          <h4>Address Proof</h4>
+          <p>Upload any document as proof of your current address.</p>
+        </div>
+      </div>
+      <button class="upload-btn">Upload</button>
+    </div>
+
+    <div class="doc-card">
+      <div class="doc-info">
+        <span class="icon">📄</span>
+        <div>
+          <h4>Income Certificate</h4>
+          <p>Upload your income certificate issued by authority.</p>
+        </div>
+      </div>
+      <button class="upload-btn">Upload</button>
+    </div>
+
+    <div class="doc-card">
+      <div class="doc-info">
+        <span class="icon">📄</span>
+        <div>
+          <h4>Passport Photo</h4>
+          <p>Upload a recent passport-sized photograph.</p>
+        </div>
+      </div>
+      <button class="upload-btn">Upload</button>
+    </div>
+
+    <div class="doc-card">
+      <div class="doc-info">
+        <span class="icon">📄</span>
+        <div>
+          <h4>Marriage Certificate</h4>
+          <p>Upload your marriage certificate.</p>
+        </div>
+      </div>
+      <button class="upload-btn">Upload</button>
+    </div>
+
+  </div>
+
+  <!-- Footer Buttons -->
+  <div class="actions">
+    <button class="prev-btn">Previous</button>
+    <button class="submit-btn" onclick="goNext()">Submit Application</button>
+  </div>
+
+</div>
+<script>
+    const uploadButtons = document.querySelectorAll(".upload-btn");
+
+uploadButtons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    btn.classList.add("uploaded");
+    btn.innerText = "Uploaded";
+  });
+});
+
+function goNext() {
+  window.location.href = "review.html"; 
+}
+
+</script>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="">Terms of Service</a>
+        <a href="">Privacy Policy</a>
+        <a href="">Accessibility</a>
+    </div>
+    <p class="copyright">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+
+
+</body>
+</html>

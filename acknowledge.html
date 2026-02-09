@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Services Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+   <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 50px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3f51b5;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.login-btn {
+    background: #3f51b5;
+    color: #fff !important;
+    padding: 6px 16px;
+    border-radius: 6px;
+}
+@media (max-width: 768px) {
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }}
+    .container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.tracking-section {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-box img {
+  max-width: 420px;
+}
+
+.content-box {
+  max-width: 500px;
+}
+
+.content-box h2 {
+  margin-bottom: 15px;
+}
+
+.content-box p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Input */
+.input-group {
+  margin-bottom: 30px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: 500;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #c7ccd6;
+  font-size: 15px;
+  background: #fff;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+button {
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button.primary {
+  background: #3b3f8c;
+  color: #fff;
+}
+
+button.secondary {
+  background: #e4e6eb;
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .tracking-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .content-box {
+    max-width: 100%;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+}
+     .footer {
+    background: #3b3f7f;
+    color: #fff;
+    padding: 26px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info-section {
+        padding: 40px 20px;
+    }
+
+    .info-section h2 {
+        font-size: 24px;
+    }
+
+    .info-section h3 {
+        font-size: 20px;
+    }
+
+    .footer-links {
+        gap: 24px;
+    }
+}
+
+
+   </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo" onclick="redirectTo('index.html')">
+        <span class="logo-icon">⬛</span>
+        <span class="logo-text">G-E-Portal</span>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Login</a>
+    </nav>
+</header>
+<script>
+    function redirectTo(page) {
+    window.location.href = page;
+}
+
+</script>
+<div class="container">
+
+  <div class="tracking-section">
+
+    <!-- Illustration -->
+    <div class="image-box">
+      <img src="girl.png" alt="Tracking Illustration">
+    </div>
+
+    <!-- Content -->
+    <div class="content-box">
+      <h2>Tracking Applications</h2>
+      <p>
+        Your application for a new ration card has been successfully submitted.
+        Please keep the following application number for tracking purposes.
+      </p>
+
+      <div class="input-group">
+        <label>Application Number</label>
+        <input type="text" value="UCS20060545875621" readonly>
+      </div>
+
+      <div class="buttons">
+        <button class="primary" onclick="trackStatus()">Track Application Status</button>
+        <button class="secondary" onclick="goDashboard()">Go to Dashboard</button>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+<script>
+    function trackStatus() {
+  window.location.href = "status.html";
+}
+
+function goDashboard() {
+  window.location.href = "dashboard.html";
+}
+
+</script>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="">Terms of Service</a>
+        <a href="">Privacy Policy</a>
+        <a href="">Accessibility</a>
+    </div>
+    <p class="copyright">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+
+
+</body>
+</html>

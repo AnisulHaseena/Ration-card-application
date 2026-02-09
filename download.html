@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Services Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+   <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 50px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3f51b5;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.login-btn {
+    background: #3f51b5;
+    color: #fff !important;
+    padding: 6px 16px;
+    border-radius: 6px;
+}
+@media (max-width: 768px) {
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }}
+    .container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+/* Section */
+.download-section {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+.card-box {
+  background: #fdeecf;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.card-box img {
+  max-width: 420px;
+  border-radius: 6px;
+}
+
+/* Status */
+.status-box h4 {
+  margin-bottom: 15px;
+  color: #4f6fa8;
+}
+
+.status-box p {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.status-pill {
+  margin-top: 15px;
+  background: #e6e8ec;
+  padding: 10px 18px;
+  border-radius: 8px;
+  display: inline-block;
+  font-size: 14px;
+}
+
+/* Buttons */
+.action-buttons {
+  margin-top: 50px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+button {
+  border: none;
+  padding: 14px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.download-btn {
+  background: #3b3f8c;
+  color: #fff;
+}
+
+.print-btn {
+  background: #e4e6eb;
+}
+
+/* Success Message */
+.success-message {
+  position: fixed;
+  bottom: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #000;
+  color: #fff;
+  padding: 16px 30px;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: bottom 0.4s ease;
+}
+
+.success-message.show {
+  bottom: 30px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .download-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .card-box img {
+    max-width: 100%;
+  }
+}
+     .footer {
+    background: #3b3f7f;
+    color: #fff;
+    padding: 26px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info-section {
+        padding: 40px 20px;
+    }
+
+    .info-section h2 {
+        font-size: 24px;
+    }
+
+    .info-section h3 {
+        font-size: 20px;
+    }
+
+    .footer-links {
+        gap: 24px;
+    }
+}
+
+
+   </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo" onclick="redirectTo('index.html')">
+        <span class="logo-icon">⬛</span>
+        <span class="logo-text">G-E-Portal</span>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Login</a>
+    </nav>
+</header>
+<script>
+    function redirectTo(page) {
+    window.location.href = page;
+}
+
+</script>
+<div class="container">
+
+  <h1>Download Ration Card</h1>
+
+  <div class="download-section">
+
+    <!-- Card Image -->
+    <div class="card-box">
+      <img src="ration card.png" alt="Ration Card">
+    </div>
+
+    <!-- Status Details -->
+    <div class="status-box">
+      <h4>Application Status</h4>
+      <p><strong>Application Number:</strong> RC2024001234</p>
+      <p><strong>Applicant Name:</strong> Priya Sharma</p>
+      <p><strong>Application Date:</strong> 2024-07-20</p>
+
+      <div class="status-pill">Current Status: Approved</div>
+    </div>
+
+  </div>
+
+  <!-- Buttons -->
+  <div class="action-buttons">
+    <button class="download-btn" onclick="downloadPDF()">Download PDF</button>
+    <button class="print-btn" onclick="printPage()">Print</button>
+  </div>
+
+</div>
+
+<!-- Success Message -->
+<div id="successMessage" class="success-message">
+  Download Successfully!!!!
+</div>
+<script>
+    function downloadPDF() {
+  const msg = document.getElementById("successMessage");
+
+  msg.classList.add("show");
+
+  // simulate download
+  setTimeout(() => {
+    msg.classList.remove("show");
+  }, 3000);
+
+  // real download example:
+  // window.location.href = "ration-card.pdf";
+}
+
+function printPage() {
+  window.print();
+}
+
+</script>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="">Terms of Service</a>
+        <a href="">Privacy Policy</a>
+        <a href="">Accessibility</a>
+    </div>
+    <p class="copyright">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+
+
+</body>
+</html>
